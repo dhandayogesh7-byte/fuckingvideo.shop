@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+*.sqlite*
+client_secret*.json
+drive-client.json
+drive-refresh-token
+*.zip
+media/
+upload-parts/
+fuckingvideo-private/
